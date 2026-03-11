@@ -1,0 +1,61 @@
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    background-color: greenyellow;
+}
+
+a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: aliceblue;
+}
+
+img {
+    height: 100px;
+}
+
+.ummig {
+    padding: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hobbies {
+    background-color: aquamarine;
+    margin: auto;
+    width: 100%;
+    display: flex;
+    border: 2px dotted black;
+}
+
+#gallery {
+    display: flex;
+    gap: 20px;
+    width: 80%;
+    overflow: hidden;
+    overflow-x: scroll;
+}
+
+#section-gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px black solid;
+    background-color: bisque;
+    margin: 20px;
+}
+
+footer {
+    background-color: gray;
+}
+
+footer > p {
+    color: white;
+}
